@@ -1,10 +1,10 @@
 {
-  "total": 4695,
-  "block": 919,
-  "review": 1953,
-  "observe": 1823,
+  "total": 4732,
+  "block": 932,
+  "review": 1967,
+  "observe": 1833,
   "allow": 0,
-  "generated_at": "2026-12-16T23:30:17+00:00",
-  "added_block": 20,
-  "removed_block": 22
+  "generated_at": "2026-12-17T21:19:09+00:00",
+  "added_block": 23,
+  "removed_block": 10
 }
