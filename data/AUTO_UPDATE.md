@@ -1,12 +1,12 @@
 # Automatic spam-list update
 
-- Last run: `2026-12-17T21:19:09+00:00`
-- BLOCK: **932**
-- REVIEW: **1967**
-- OBSERVE: **1833**
+- Last run: `2026-12-18T21:12:56+00:00`
+- BLOCK: **919**
+- REVIEW: **1976**
+- OBSERVE: **1884**
 - ALLOW: **0**
-- New BLOCK numbers: **23**
-- Removed from BLOCK: **10**
+- New BLOCK numbers: **22**
+- Removed from BLOCK: **35**
 - Sources OK: **7**
 - Sources failed: **173**
 - Sources blocked by robots.txt: **0**
